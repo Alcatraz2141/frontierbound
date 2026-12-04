@@ -1,7 +1,7 @@
 # Frontierbound
 *From first principles to frontier AI systems.*
 
-
+![Frontierbound — From first principles to frontier AI systems](./assets/frontierbound-banner-color.png)
 
 An open engineering initiative to understand, implement and benchmark the systems powering modern artificial intelligence, from GPU kernels and language model training to inference engines and autonomous agents.
 
